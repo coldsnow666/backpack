@@ -1,0 +1,109 @@
+.center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  position: relative;
+  min-width: 0;
+}
+
+.topAction {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.appraisalBtn {
+  font-size: 13px;
+  color: var(--text-white);
+  background: rgba(20, 40, 80, 0.6);
+  padding: 6px 24px;
+  border-radius: 20px;
+  border: 1px solid var(--border-blue);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.appraisalBtn:hover {
+  background: rgba(30, 60, 110, 0.8);
+}
+
+.petDisplay {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.petModel {
+  position: relative;
+  width: 330px;
+  height: 290px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+
+.petPlaceholder {
+  height: 400px;
+  width: 400px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.petImage {
+  object-fit: contain;
+  object-position: center;
+  filter: drop-shadow(0 0 20px rgba(200, 160, 80, 0.3));
+}
+
+.petGlow {
+  position: absolute;
+  width: 200px;
+  height: 60px;
+  bottom: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: radial-gradient(ellipse, rgba(100, 160, 255, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.bottomBar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+}
+
+.hexSlots {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.hexSlot {
+  width: 52px;
+  height: 52px;
+  background: rgba(15, 30, 60, 0.7);
+  border: 2px solid rgba(60, 100, 160, 0.4);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: rgba(80, 140, 200, 0.5);
+  cursor: pointer;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+}
+
+.lockIcon {
+  font-size: 18px;
+}

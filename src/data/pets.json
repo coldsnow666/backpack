@@ -1,0 +1,104 @@
+[
+    {
+    "id": 2,
+    "name": "魔焰猩猩",
+    "gender": "male",
+    "level": 78,
+    "avatarColor": "#c8a050",
+    "avatarEmoji": "🐉",
+    "isActive": true,
+    "type": ["火"],
+    "nature": "温顺",
+    "talent": 0,
+    "trait": "无",
+    "stats": {
+      "attack": { "value": 321, "bonus": 5 },
+      "defense": { "value": 252 },
+      "spAttack": { "value": 200, "bonus": 2 },
+      "spDefense": { "value": 295, "bonus": 0 },
+      "speed": { "value": 301, "bonus": 4 },
+      "hp": { "value": 477, "bonus": 0 }
+    },
+    "badges": [
+      { "label": "PVE", "color": "blue" },
+      { "label": "减伤", "color": "purple" },
+      { "label": "强化", "color": "cyan" }
+    ],
+    "skills": [
+      { "icon": "🔴", "name": "虹光星龙破", "power": 150, "pp": "5/5", "type": "skill" },
+      { "icon": "🟣", "name": "聚能脉冲", "power": 140, "pp": "5/5", "type": "skill" }
+    ],
+    "resistances": [
+      { "icon": "🔵", "name": "几米能量", "power": 0, "pp": "5/5", "type": "resistance" },
+      { "icon": "🔵", "name": "重力压迫", "power": 0, "pp": "5/5", "type": "resistance" }
+    ]
+  },
+  {
+    "id": 1,
+    "name": "闪光波克尔",
+    "gender": "male",
+    "level": 100,
+    "avatarColor": "#c8a050",
+    "avatarEmoji": "🐉",
+    "isActive": true,
+    "type": ["飞行"],
+    "nature": "温顺",
+    "talent": 0,
+    "trait": "无",
+    "stats": {
+      "attack": { "value": 321, "bonus": 5 },
+      "defense": { "value": 252 },
+      "spAttack": { "value": 200, "bonus": 2 },
+      "spDefense": { "value": 295, "bonus": 0 },
+      "speed": { "value": 301, "bonus": 4 },
+      "hp": { "value": 477, "bonus": 0 }
+    },
+    "badges": [
+      { "label": "PVE", "color": "blue" },
+      { "label": "减伤", "color": "purple" },
+      { "label": "强化", "color": "cyan" }
+    ],
+    "skills": [
+      { "icon": "🔴", "name": "虹光星龙破", "power": 150, "pp": "5/5", "type": "skill" },
+      { "icon": "🟣", "name": "聚能脉冲", "power": 140, "pp": "5/5", "type": "skill" }
+    ],
+    "resistances": [
+      { "icon": "🔵", "name": "几米能量", "power": 0, "pp": "5/5", "type": "resistance" },
+      { "icon": "🔵", "name": "重力压迫", "power": 0, "pp": "5/5", "type": "resistance" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "魔焰猩猩",
+    "gender": "male",
+    "level": 100,
+    "avatarColor": "#c8a050",
+    "avatarEmoji": "🐉",
+    "isActive": true,
+    "type": ["火"],
+    "nature": "温顺",
+    "talent": 0,
+    "trait": "无",
+    "stats": {
+      "attack": { "value": 321, "bonus": 5 },
+      "defense": { "value": 252 },
+      "spAttack": { "value": 200, "bonus": 2 },
+      "spDefense": { "value": 295, "bonus": 0 },
+      "speed": { "value": 301, "bonus": 4 },
+      "hp": { "value": 477, "bonus": 0 }
+    },
+    "badges": [
+      { "label": "PVE", "color": "blue" },
+      { "label": "减伤", "color": "purple" },
+      { "label": "强化", "color": "cyan" }
+    ],
+    "skills": [
+      { "icon": "🔴", "name": "虹光星龙破", "power": 150, "pp": "5/5", "type": "skill" },
+      { "icon": "🟣", "name": "聚能脉冲", "power": 140, "pp": "5/5", "type": "skill" }
+    ],
+    "resistances": [
+      { "icon": "🔵", "name": "几米能量", "power": 0, "pp": "5/5", "type": "resistance" },
+      { "icon": "🔵", "name": "重力压迫", "power": 0, "pp": "5/5", "type": "resistance" }
+    ]
+  }
+]

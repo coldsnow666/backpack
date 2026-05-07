@@ -1,0 +1,54 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.medium {
+  padding: 2px 10px;
+  font-size: 13px;
+}
+
+.small {
+  padding: 1px 6px;
+  font-size: 11px;
+}
+
+.purple {
+  background: rgba(100, 60, 180, 0.6);
+  border: 1px solid rgba(140, 100, 220, 0.5);
+  color: #d0b8ff;
+}
+
+.blue {
+  background: rgba(40, 80, 160, 0.6);
+  border: 1px solid rgba(80, 140, 220, 0.5);
+  color: #a0c8ff;
+}
+
+.cyan {
+  background: rgba(20, 100, 140, 0.6);
+  border: 1px solid rgba(60, 160, 200, 0.5);
+  color: #80e0ff;
+}
+
+.orange {
+  background: rgba(160, 80, 20, 0.6);
+  border: 1px solid rgba(220, 120, 40, 0.5);
+  color: #ffc080;
+}
+
+.green {
+  background: rgba(30, 120, 60, 0.6);
+  border: 1px solid rgba(60, 180, 100, 0.5);
+  color: #80ffa0;
+}
+
+.gray {
+  background: rgba(60, 70, 90, 0.6);
+  border: 1px solid rgba(100, 120, 150, 0.5);
+  color: #b0c0d0;
+}

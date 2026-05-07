@@ -1,0 +1,180 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  width: 280px;
+  min-width: 220px;
+  padding: 12px;
+  position: relative;
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 12px;
+}
+
+.backBtn {
+  font-size: 28px;
+  color: var(--text-white);
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.backBtn:hover {
+  color: var(--accent-cyan);
+}
+
+.gridIcon {
+  font-size: 22px;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.lineupHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 4px 0;
+}
+
+.lineupLabel {
+  font-size: 13px;
+  color: var(--text-light);
+  background: rgba(20, 40, 80, 0.6);
+  padding: 4px 10px;
+  border-radius: 4px;
+  border: 1px solid var(--border-blue);
+}
+
+.switchBtn {
+  font-size: 12px;
+  color: var(--text-white);
+  background: linear-gradient(135deg, #5040a0, #4060c0);
+  padding: 4px 14px;
+  border-radius: 4px;
+  border: 1px solid rgba(100, 80, 200, 0.5);
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.switchBtn:hover {
+  opacity: 0.85;
+}
+
+.refreshBtn {
+  font-size: 18px;
+  color: var(--accent-cyan);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.gridArea {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.slotGroup {
+  display: flex;
+  align-items: stretch;
+}
+
+.sideLabel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: bold;
+  width: 48px;
+  min-width: 22px;
+  color: rgb(137 183 226);
+  background: #0f3971;
+  padding: 8px 3px;
+  border-radius: 0 4px 4px 0;
+  border: 1px solid rgba(60, 140, 200, 0.3);
+  border-left: none;
+}
+
+.slotGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+  padding: 4px 0 4px 8px;
+  flex: 1;
+}
+
+.slotCell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+  border-radius: 4px;
+  border: 2px solid transparent;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.slotCell:active {
+  cursor: grabbing;
+}
+
+.slotCellDragOver {
+  border-color: rgba(64, 200, 255, 0.6);
+  box-shadow: 0 0 12px rgba(64, 200, 255, 0.3);
+  background: rgba(64, 200, 255, 0.05);
+}
+
+.emptySlot {
+  width: 94px;
+  height: 124px;
+  border: 2px dashed rgba(60, 100, 160, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(10, 25, 50, 0.3);
+}
+
+.emptyIcon {
+  font-size: 22px;
+  color: rgba(80, 140, 200, 0.4);
+}
+
+.bottomActions {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.actionBtn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--text-white);
+  background: rgba(20, 50, 90, 0.7);
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid var(--border-blue);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.actionBtn:hover {
+  background: rgba(30, 60, 110, 0.8);
+}
+
+.actionIcon {
+  font-size: 14px;
+}

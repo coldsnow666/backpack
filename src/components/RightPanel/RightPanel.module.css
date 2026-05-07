@@ -1,0 +1,266 @@
+.panel {
+  width: 340px;
+  min-width: 340px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 68px 0px;
+  box-sizing: border-box;
+  /* margin: 12px 12px; */
+  /* margin: 24px; */
+  background: none;
+  border: none;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(80, 140, 220, 0.3) transparent;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.nameRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.genderIcon {
+  color: #60a0ff;
+  font-size: 18px;
+}
+
+.petName {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-white);
+}
+
+.autoSetBtn {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--text-light);
+  background: rgba(30, 50, 90, 0.7);
+  padding: 4px 12px;
+  border-radius: 4px;
+  border: 1px solid var(--border-blue);
+  cursor: pointer;
+}
+
+.autoSetBtn:hover {
+  background: rgba(40, 60, 110, 0.8);
+}
+
+.typeRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.plusIcon {
+  font-size: 18px;
+  color: var(--accent-green);
+  cursor: pointer;
+}
+
+.typeTag {
+  display: flex;
+  align-items: center;
+  background-color: #4154a6;
+  padding: 5px;
+  width: 100%;
+  font-weight: bold;
+  /* gap: 4px;
+  background: rgba(180, 60, 60, 0.5);
+  padding: 3px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #ffb0b0;
+  border: 1px solid rgba(200, 80, 80, 0.4); */
+}
+
+
+.typeIcon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  margin-right: 5px;
+}
+
+.arrow {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-left: auto;
+}
+
+/* Info grid */
+.infoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 16px;
+  padding: 6px 0;
+  font-size: 13px;
+}
+
+.infoRow {
+  display: flex;
+  align-items: center;
+}
+
+.infoLabel {
+  color: var(--text-muted);
+}
+
+.infoValue {
+  color: var(--text-white);
+  font-weight: 600;
+  margin-left: 4px;
+}
+
+/* Sections */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--text-white);
+  background-color: #4154a6;
+  padding: 5px;
+  width: 100%;
+}
+
+.sectionIcon {
+  font-size: 16px;
+}
+
+/* Stats grid */
+.statsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 16px;
+  padding: 4px 0;
+}
+
+/* Trait tags */
+.traitTags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Skill table */
+.skillTableHeader {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  background: linear-gradient(
+  to bottom,
+  #18519D 0%,
+  #1D69BD 55%,
+  #1496DC 100%
+);
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  height: 40px;
+  align-items: center;
+}
+
+.skillColTitle {
+  /* text-align: center; */
+  color: var(--text-white);
+}
+
+.skillGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.extraSkill {
+  margin-top: 2px;
+}
+
+/* Bottom actions */
+.bottomActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid rgba(60, 100, 160, 0.2);
+}
+
+.sBtn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(30, 60, 100, 0.6);
+  border: 1px solid var(--border-blue);
+  font-size: 16px;
+  color: var(--accent-cyan);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.followBtn {
+  flex: 1;
+  padding: 12px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-white);
+  background:#395496;
+  border-radius: 100px;
+  border: 1px solid rgba(80, 120, 220, 0.4);
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.followBtn:hover {
+  opacity: 0.85;
+}
+
+.storeBtn {
+  flex: 1;
+  padding: 8px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-white);
+  background: rgba(30, 50, 80, 0.7);
+  border-radius: 6px;
+  border: 1px solid var(--border-blue);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.storeBtn:hover {
+  background: rgba(40, 60, 100, 0.8);
+}
+
+.shareBtn {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  background: rgba(30, 60, 100, 0.6);
+  border: 1px solid var(--border-blue);
+  font-size: 18px;
+  color: var(--text-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}

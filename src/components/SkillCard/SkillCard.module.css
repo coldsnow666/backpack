@@ -1,0 +1,49 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  background: rgba(20, 40, 80, 0.6);
+  border: 1px solid rgba(60, 100, 180, 0.3);
+}
+
+.card.resistance {
+  background: rgba(40, 20, 60, 0.4);
+  border-color: rgba(100, 60, 160, 0.3);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.icon {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+}
+
+.name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-white);
+}
+
+.stats {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.power {
+  color: var(--accent-orange);
+  font-weight: 500;
+}
+
+.pp {
+  color: var(--text-muted);
+}

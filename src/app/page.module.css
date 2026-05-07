@@ -1,0 +1,130 @@
+.page {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+/* Open backpack button */
+.openBtn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #3050a0, #5040b0);
+  padding: 14px 36px;
+  border-radius: 12px;
+  border: 1px solid rgba(100, 120, 255, 0.4);
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(60, 80, 200, 0.3), 0 0 40px rgba(60, 80, 200, 0.15);
+  transition: transform 0.2s, box-shadow 0.2s, opacity 0.4s 0.5s;
+  font-family: inherit;
+}
+
+.openBtn:hover {
+  transform: translate(-50%, -50%) scale(1.05);
+  box-shadow: 0 0 40px rgba(60, 80, 200, 0.6), 0 0 80px rgba(60, 80, 200, 0.25);
+}
+
+.openBtnVisible {
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(0.8);
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.backpack {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  background: linear-gradient(135deg, #060e1f 0%, #0a1a35 30%, #0d1f40 60%, #081428 100%);
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+.backpackVisible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.bgOverlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(20, 80, 160, 0.12) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 30%, rgba(60, 40, 140, 0.1) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 80%, rgba(20, 60, 120, 0.08) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bgOverlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(40, 100, 200, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(40, 100, 200, 0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.layout {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Slide from left */
+.slideLeft {
+  display: flex;
+  transform: translateX(-100%);
+  opacity: 0;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.5s ease;
+}
+
+.slideLeftIn {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+/* Slide from right */
+.slideRight {
+  display: flex;
+  transform: translateX(100%);
+  opacity: 0;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.1s, opacity 0.5s ease 0.1s;
+}
+
+.slideRightIn {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+/* Slide from bottom */
+.slideUp {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  transform: translateY(60px);
+  opacity: 0;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.15s, opacity 0.5s ease 0.15s;
+}
+
+.slideUpIn {
+  transform: translateY(0);
+  opacity: 1;
+}
